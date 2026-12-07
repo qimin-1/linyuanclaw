@@ -1,5 +1,7 @@
 # Lin渊Claw 智能助手 v2
 
+[参与开发](CONTRIBUTING.md) · [架构](ARCHITECTURE.md) · [安全](SECURITY.md)
+
 > Windows 桌面聊天软件的 AI 自动回复助手 —— RPA + AI 视觉识别 + 五笔输入法打字
 >
 > 注：文中 **WX** 指某款 Windows 桌面聊天软件，此处不点名。

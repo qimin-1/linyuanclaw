@@ -46,7 +46,17 @@ node_modules/
 pythonvenv/
 venv/
 config/config_user_*.json
-# windinput 运行时二进制与数据需要入库，构建依赖它们
+
+# ============== 第三方二进制不入库（按需自备）==============
+# 输入法（windinput）与键鼠驱动层（interception）的预编译产物不随仓库分发；
+# 获取方式见 windinput/THIRD_PARTY_NOTICES.txt 与 BUILD.md。
+windinput/*.exe
+windinput/*.dll
+windinput/vcredist/
+python/rpa/*.exe
+python/rpa/*.dll
+electron/*.exe
+python/rpa/dist/
 
 # ============== 图标是构建产物，不入库 ==============
 electron/assets/icon_*.png

@@ -106,6 +106,11 @@
 
 完整步骤、依赖版本、常见报错处理见 **[BUILD.md](BUILD.md)**。
 
+> **第三方二进制不随仓库分发**：`windinput/wind_input.exe`、`wind_tsf*.dll`、
+> `vc_redist.x64.exe`、`interception.dll`、`install-interception.exe` 等预编译件
+> 不在 Git 历史里。按 `windinput/THIRD_PARTY_NOTICES.txt` 指出的上游项目自行获取
+> 并放回对应目录，或使用 Releases 里的安装包。
+
 ---
 
 ## 配置说明
